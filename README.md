@@ -9,8 +9,6 @@ Features: sign-up and login, a list of sessions, session details, favourites sav
 - Storage, API and notifications: `src/services`
 - Screenshots: `evidence`
 
-The navigation shell, styled components (`src/ui`), notification adapter (`src/services/notifier*.js`), Favourites screen and sample data were set up with help from an AI assistant.
-
 ## Run it
 
 ```
