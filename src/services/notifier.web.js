@@ -1,7 +1,8 @@
 // READY-MADE: same four functions as notifier.js, for when the app runs in a browser.
 // Browser reminders only fire while the page is open.
 let timers = [];
-const show = (title, body) => new Notification(title, { body });
+// requireInteraction keeps the pop-up on screen until the user closes it.
+const show = (title, body) => new Notification(title, { body, requireInteraction: true });
 
 export async function askPermission() {
   if (typeof Notification === 'undefined') return false;
